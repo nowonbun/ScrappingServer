@@ -1,0 +1,3 @@
+﻿# ScrappingServer
+
+Initial README.
